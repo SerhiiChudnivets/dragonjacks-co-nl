@@ -132,7 +132,7 @@
       "isHomepage": false,
       "order": 0,
       "lang": "nl-NL",
-      "faqTitle": "FAQ",
+      "faqTitle": "Veelgestelde vragen over Dragon Jacks",
       "popupText": "🐉 Nog geen account? Registreer je en ontvang 400% tot € 2.000 + 100 Free Spins.",
       "popupLogo": "/uploads/dragon-jacks-logo.webp",
       "sections": null,
@@ -477,8 +477,8 @@
     }
   ],
   "url": "dragonjacks.co.nl",
-  "_generated_at": "2026-12-09T10:27:31.487Z",
+  "_generated_at": "2026-12-09T10:28:22.044Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-09T10:27:32.263Z",
-  "_deploy_trigger": "fewqk"
+  "_last_deploy": "2026-12-09T10:28:22.768Z",
+  "_deploy_trigger": "893u3"
 }
