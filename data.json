@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"m6c6ZaUkNkME01HsOEY1625Q-TN8EJQjYCHuAdd4P-Q\" />\n<link rel=\"canonical\" href=\"https://dragonjacks.co.nl/\">\n\n",
   "template": "tupchiy",
   "language_code": "nl-NL",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -477,8 +477,8 @@
     }
   ],
   "url": "dragonjacks.co.nl",
-  "_generated_at": "2026-12-09T10:44:01.184Z",
+  "_generated_at": "2026-12-09T10:48:58.630Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-09T10:44:01.943Z",
-  "_deploy_trigger": "m6j9e"
+  "_last_deploy": "2026-12-09T10:48:59.303Z",
+  "_deploy_trigger": "qsx5er"
 }
